@@ -1,0 +1,9 @@
+.footer { padding: 24px 16px; }
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  color: #5b1999;           /* purple like your sample */
+  font-weight: 700;
+  font-size: clamp(16px, 2.2vw, 22px);
+}

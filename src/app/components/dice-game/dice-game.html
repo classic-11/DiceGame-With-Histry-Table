@@ -1,0 +1,18 @@
+<div class="card">
+  <h2>Dice Game</h2>
+
+  <div class="dice-row" *ngIf="current; else noRoll">
+    <img [src]="'assets/dice/die-' + current!.die1 + '.png'" alt="die 1">
+    <img [src]="'assets/dice/die-' + current!.die2 + '.png'" alt="die 2">
+  </div>
+
+  <ng-template #noRoll><p>Click “Roll” to begin!</p></ng-template>
+
+  <p class="sum" *ngIf="current">Sum: {{ current.sum }}</p>
+
+  <div class="actions">
+    <button (click)="onRoll()">🎲 Roll</button>
+    <a routerLink="/history" class="link">View Roll History</a>
+  </div>
+</div>
+

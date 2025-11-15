@@ -1,0 +1,10 @@
+.header {
+  padding: 24px 16px;
+  text-align: center;
+}
+.header h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 44px);
+  color: #d60000;            /* red like your screenshot */
+  font-weight: 800;
+}
